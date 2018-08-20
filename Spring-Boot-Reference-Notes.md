@@ -10,6 +10,8 @@
 
 2.0.4版本的文档在[这里](https://docs.spring.io/spring-boot/docs/2.0.4.RELEASE/)，如截图：
 
+![https://docs.spring.io/spring-boot/docs/2.0.4.RELEASE/](https://github.com/leizhnxp/learning/blob/master/spring-boot-doc.PNG)
+
 分了几个部分
 
 + [actuator-api](https://docs.spring.io/spring-boot/docs/2.0.4.RELEASE/actuator-api/)
