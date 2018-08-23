@@ -11,7 +11,7 @@
 
 # 9. System Requirements 可以略过
 
-也就是最后一句确实可以提下，即spring boot也可以打war包的，这个war包还是个可执行的war包（我没干过）！对于maven的构建方式，仅仅需要声明构件类型为war即可
+也就是最后一句确实可以提下，即spring boot也可以打war包的，而且这个war包还是个可执行的war包！对于maven的构建方式，仅仅需要声明构件类型为war即可
 
 # 10. Installing Spring Boot CLI - coding前的准备工作
 
@@ -21,24 +21,28 @@
 
 这里面主要是提到了这么一个重要的东西：**以maven为例，究竟一个Spring Boot的maven工程的pom有什么与众不同**？
 
-+ 标志内容之一：通过parent或者dependencyManagement引入Spring Boot的BOM（而不是你自家的）
-+ 标志内容之二：denpendency中按需声明的starters（而不用你自己乱写一通）
-+ 标志内容之三：build.plugins部分声明plugin，spring boot maven plugin（其实你不写也行...）
++ 标志内容之一：通过parent或者dependencyManagement引入Spring Boot的BOM（而不是自家私造的）
++ 标志内容之二：denpendency中按需声明的starters（而不用事必躬亲乱写一通）
++ 标志内容之三：build.plugins部分声明plugin，spring boot maven plugin（其实不写也行...）
 
 关于BOM清单部分，这个省了很多不必要的版本约定部分
 
-> 最近好多人问我搭架子，我多少有点不解，这也是我最终决定自己再好好消化一下Ref文档，看看到底是不是自己理解有偏差了（事实证明还好我即便有错应该不至于离谱）；以前需要手动生成项目脚手架，统一依赖的版本是主要目的之一，现在在Spring Boot这里得到了极大的解放，解放了所有人实际上
+> 这里真是插点特别的私人情绪：最近好多人跑来说要拜托搭个架子，着实有点不解，Spring Boot 不是有很不错的解决方案么？这也是最终决定自己再好好消化一下Ref文档，看看到底是不是自己理解有偏差了的动因（事实证明还好，即便有错应该不至于离谱）
+> 
+> 以前需要手动生成项目脚手架，统一依赖的版本是主要目的之一，现在在Spring Boot这里得到了极大的解放，解放了所有人实际上
+> 
+> 过去的所谓脚手架，大都是一个样板化boilerplate的代码、配置，管理的不好（如果不产品化，实际上也很难管理好）就会形成一个臃肿的存在，大量的冗余和重复，干扰真正的目的；maven给出了解决方案是 archetype:generate，只是整体推广效果相当差，受众接受度也不高，但是思路是很正确的——做一个程序，乃至一个产品来完成这个目的；Spring Boot如同Spring一直做的那样，立足于现状，改变了现状，所以确实是一个值得尊重的产品
 
-关于starters，这是最没技术含量的部分之一（但并非不重要，或者说它展示了依赖传递的一种best practice），当然Spring Boot 基础注解和自动装配的jar包也是借道这里引入的（所有的starter按图索骥都会追溯到它，然后就是maven那套规则来做依赖传递时的相同jar包甄选和派出）
+关于starters，这是最没技术含量的部分之一（但并非不重要，或者说它展示了依赖传递的一种best practice），当然Spring Boot 基础注解和Auto-configuration的jar包也是借道这里引入的（所有的starter按图索骥都会追溯到它，然后就是maven那套规则来做依赖传递时的相同jar包甄选和排除）
 
-关于 plugin部分，有一点点需要注意的，如果用的parent形式，就比较方便了，因为parent属于无脑继承，但是文档中偏偏提到了用dependencyManagment引入spring boot（组合），这时的plugin部分是需要额外配置的，这块儿内容在11.5节有提到，并给出了链接（就是maven-plugin那份文档），文档这里只提到无法单独对PluginManagment进行import设置，所以要打可执行jar包，为了减少配置，还是直接parent spring boot就可以了
+关于 plugin 部分，有一点点需要注意的，如果用的parent形式，就比较方便了，因为parent属于无脑继承，但是文档中偏偏提到了用dependencyManagment引入spring boot（组合），这时的plugin部分是需要额外配置的，这块儿内容在11.5节有提到，并给出了链接（就是maven-plugin那份文档），文档这里只提到无法单独对PluginManagment进行import设置，所以要打可执行jar包，为了减少配置，还是直接parent spring boot就可以了
 
 ## 10.2 
 
-Spring 当年好像押宝过groovy，所以Spring Boot CLI这个东西我个人推测很有可能在他们内部是个怪胎（也不排除人家是喜欢抛弃式原型的），不仅这里有一节，后面还有单独一个Part来讲他的，抛开其实用性如何不谈，10.2节的意义更多在于：
+Spring 当年好像押宝过groovy，所以Spring Boot CLI这个东西无责任推测一下，很有可能在他们内部是个怪胎（也不排除人家是喜欢抛弃式原型的），不仅这里有一节，后面还有单独一个Part来讲他的，抛开其实用性如何不谈，10.2节的意义更多在于：
 
 + 知道有这么个工具，他除了吹嘘的那一大堆可能也用不到功能，把他当封装好的Spring Initializer命令行版也行（不必操控curl去捅start.spring.io），如果真的还想要自己的脚手架（可能有这个需要，但真的有这个必要么？这是在越界约定优于配置的信仰），这可以考虑作为基础工具之一（其实也可能curl更好，因为curl几乎是所有*nix发行版预置）
-+ 额外福利，秀了一下全平台各种的包管理器...不知Spring的文档里面把choco scoop homebrew macport 都覆盖了是几个意思，感觉和Spring Boot的目的都不太搭界...不过话说回来了，当初我知道这两个东西，包括sdkman，不会就是拜这份文档所赐吧（记忆确实模糊了）...
++ 额外福利，秀了一下全平台各种的包管理器...不知Spring的文档里面把choco scoop homebrew macport 都覆盖了是几个意思，感觉和Spring Boot的目的都不太搭界...不过话说回来了，当初知道这两个东西，包括sdkman，不会就是拜这份文档所赐吧（记忆确实模糊了）...
 
 ## 10.3
 
@@ -58,7 +62,7 @@ Spring 当年好像押宝过groovy，所以Spring Boot CLI这个东西我个人�
 
 11.4节运行```mvn spring-boot:run```的时候并没有在 pom 里面声明 spring boot maven 插件，而是在11.5节的时候要求加入plugin这段配置，然后要求执行```mvn clean package```
 
-那凭什么不声明的时候我可以 mvn spring-boot:run，而声明了之后要执行mvn clean package呢？如果这个问题不觉得奇怪，那么应该试试看，如果不补充11.5节那段plugin声明，如何完成打出spring boot风格的可执行jar包（这本质上只是一个maven的问题，所以这份Ref文档没有细说是可以理解的，但是他偏偏这么行文下来，是否有用意呢？估计想多了）
+那凭什么不声明的时候可以 mvn spring-boot:run，而声明了之后要执行mvn clean package呢？如果这个问题不觉得奇怪，那么应该试试看，如果不补充11.5节那段plugin声明，如何完成打出spring boot风格的可执行jar包（这本质上只是一个maven的问题，所以这份Ref文档没有细说是可以理解的，但是他偏偏这么行文下来，是否有用意呢？估计想多了）
 
 如果能做到这点，相信对最简单的Part II这章的学习在理解层面会有进一步的深化：maven和Spring Boot的关系，或者说Spring Boot如何利用maven能力这个方面
 
