@@ -2,7 +2,7 @@
 
 所谓git 工作流，就是用git来做vcs时候的一套工作流程
 
-广义上讲，由于一般需要用给host的服务，也就是github、gitlab、bitbucket这么几个选择，所以祥细说起来，应当包括如何在这些平台上发起issue和discussion并resovle和close的过程
+广义上讲，由于一般无论自建还是托管中心库都会带一个管理平台，事实上现在也就是github、gitlab、bitbucket这么几个选择，所以祥细说起来，应当包括如何在这些平台上发起issue和discussion并resovle和close的过程
 
 考虑到这些过程很有可能被外化到例如JIRA等这类专业平台上做的情况，太复杂，所以这里限制在讨论从中心库master到撰写完内容要贡献回中心库master这段历程
 
