@@ -70,7 +70,7 @@ Spring Boot Reference 有一个[章节](https://docs.spring.io/spring-boot/docs/
 
 + [Part I. Spring Boot Documentation](Spring-Boot-Reference-Notes---Part-I)
 + [Part II. Getting Started](Spring-Boot-Reference-Notes---Part-II)
-+ Part III. Using Spring Boot
++ [Part III. Using Spring Boot](Spring-Boot-Reference-Notes-Part-II)
 + Part IV. Spring Boot features
 + Part V. Spring Boot Actuator:Production-ready features
 + Part VI. Deploying Spring Boot Applications
