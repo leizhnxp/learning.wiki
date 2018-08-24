@@ -69,8 +69,8 @@ Spring Boot Reference 有一个[章节](https://docs.spring.io/spring-boot/docs/
 为了避免这个文档在解释Spring Boot Reference结构时变成跟他的ToC一样很难概览，因此分段落介绍拆成独立的wiki页来说明，分段落导读则需移步
 
 + [Part I. Spring Boot Documentation](Spring-Boot-Reference-Notes---Part-I)
-+ [Part II. Getting Started](Spring-Boot-Reference-Notes---Part-II)
-+ [Part III. Using Spring Boot](Spring-Boot-Reference-Notes-Part-II)
++ [Part II. Getting Started](Spring-Boot-Reference-Notes-Part-II)
++ Part III. Using Spring Boot
 + Part IV. Spring Boot features
 + Part V. Spring Boot Actuator:Production-ready features
 + Part VI. Deploying Spring Boot Applications
