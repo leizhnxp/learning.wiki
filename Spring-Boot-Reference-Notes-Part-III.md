@@ -84,6 +84,48 @@
 
 > 这里插一个问题，后面再看是不是有更合适的地方讨论，就是当分散了配置时候，实际上缺少了一份单一的可参考的配置文档（Rod Johnson当年可还是委婉的将一份单一的xml文档当成一个优势来阐述的，当然他面对的场景是DI还非主流，EJB充其量有个依赖查找时候的Java世界），去掉这份聚合文档的好处在于几乎已经把唯一一个会在代码库提交时候产生冲突的点去掉了，除此之外当需要聚合浏览的时候，可以利用@Configuration注解来做搜索，是grep还是IDE就凭习惯了
 
+## 15.2 Importing XML Configuration
+
+这里也是讲的Spring的特性，提一下也是为了表明，这些经验依旧适用
+
+# 16. Auto-configuration
+
+终于来正格的了
+
+导语国文翻译吧
+
+> Spring Boot 自动装配功能（auto-configuration）试图根据依赖的jar包来完成Spring应用的自动配置；例如，如果classpath中包含HSQLDB，并且没有手动配置任何的数据库连接Bean，那么Spring Boot会自动配置（auto-configures）一个in-memory类型的数据库实例
+>
+> 需要通过在一个@Configuration注解过的类上添加@EnableAutoConfiguration或者@SpringBootApplication注解来开启自动装配功能（auto-configuration）
+>
+> Tip 只应该添加 @SpringBootApplication 或 @EnableAutoConfiguration 其中的一个，通常建议只加在最主要的那个@Configuration类上面
+
+这里描述了几层意思：
+
++ Spring Boot 自动配置功能是干什么的（也基本上描述了他怎么做的）：
+  - 它根据classpath里面的依赖和具体应用的配置情况来决定是否提供一个缺省配置
+  - 换句话说如果应用自己配置了一个，那它就不会提供缺省配置了
++ Spring Boot 可以通过@EnableAutoConfiguration开启
++ Spring Boot 可以通过@SpringBootApplication 开启
++ @EnableAutoConfiguration 和 @SpringBootApplication 不要同时出现
++ 只出现一次也就够了，并且仅在最顶级的@Configuration注解修饰的类上出现就够了
+
+## 16.1 Gradually Replacing Auto-configuration
+
+讲述如何替换掉Auto-Configuration的行为：当出现了自定义的配置的时候，Auto-Configuration的行为就自然被替换掉了，这在前面导语里面也提到了，这里举了个例子，如果显式的配置了一个DataSource Bean，那缺省的嵌入式数据库将不被启用；从他这个描述来看，至少自动配置功能是会识别bean的名字的
+
+如果想了解当前应用了哪些自动配置，并且为什么他们被启用了，那么可以通过在启动时增加一个--debug的开关；然后就能在控制台日志里面看到了（应当是仅在控制台日志中打印了，否则为什么说的这么绕？）
+
+## 16.2 Disabling Specific Auto-configuration Classes
+
+如题，讲述如何禁用特定的自动配置类，通过注解@EnableAutoConfiguration来排除，例子写的很清楚
+
+然后又是Spring一项惯用的花活，一个事儿往往好几个方法来做：
+
++ 排除的时候可以直接排除类，也可以用全限定的名字来排除
++ 还可以通过属性值的配置来完成（那就意味着可以通过命令行参数来完成了？待验证）
+
+# 17. Spring Beans and Dependency Injection
 
 
 
