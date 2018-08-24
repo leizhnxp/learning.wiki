@@ -1,4 +1,4 @@
-这是必读的最后一部分，内容稍微开始有点料了
+这是底线学习的最后一部分，内容稍微开始有点料了
 
 开篇是告诉读者他的主体范围，乍看起来和前一章差不多啊，所以她说是 more detail；然后往回找补说这里也有点小秘籍（best practices），虽然并非必须，但是会让你更爽云云...
 
@@ -57,6 +57,32 @@
 最后还有一个tip，里面指向了Spring Boot 代码仓库中文件，里面维护了一个[列表](https://github.com/spring-projects/spring-boot/blob/master/spring-boot-project/spring-boot-starters/README.adoc)，是一些社区项目自己维护的starter，如果要使用这些库，可以选用这些starter，但由于和Spring Boot工程是分离的，Spring Boot Reference中没有讨论相关的版本问题，所以需要自己考察一下版本兼容性问题
 
 # 14. Structuring Your Code
+
+总领一句就是，确实是废话，但是还是得说的意思
+
+## 14.1 Using the “default” Package
+
+乍一看标题，吓一大跳，就这样还叫Best Practices，牌子大也不能这样，所以说起名得多种要，看正文明明就是Avoid Using么，估计是作者怕读者看睡着了，故意这么写吧，这一节貌似可以补充到java code style guide里面，原来通常避免是因为有一些其他的问题，比如JNI时候default包好像会有点问题，Spring这个理由更充分了
+
+## 14.2 Locating the Main Application Class
+
+如果说Spring Boot真有什么约束，这是一个，把启动类放在顶层包里面，用于隐式的声明要对哪些包做扫描；Tip里面的意思就是如果Developer就是不这么干，也是可以的，这时候就不能仅用@SpringBootApplication注解了，这样才能自己声明扫描的包的范围
+
+下面是示例，说的很清楚
+
+# 15. Configuration Classes
+
+15 节导语主要强调了Spring Boot提倡的风格就是基于Java的配置类，而不是XML（尽管有这个能力），并且建议main方法的那个类当作一个@Configuration的主类（很有些卖关子的感觉）
+
+@Configuration注解引入，没记错应该至少Spring 3就有了，当时选了它应该是STS的插件在xml撰写时候提示能力不足（或者干脆有的同学就不用插件），它原始的设计目的记不太清了，但是确实是Spring 4之后各种条件化的注解，进一步的释放了Java-Based Configuration的能力
+
+再到Spring Boot里，后面到Auto-Configuration进来之后还可以这样个玩儿法，应该完全超出绝大多数人的想象了
+
+## 15.1 Importing Additional Configuration Classes
+
+提示说@Configuration可以不止写在一处，用@Import或者@ComponentScan可以用来组合起来，这个技巧或者说规则还是很重要的，特别是考虑用@ComponentScan，可以进一步的消除配置的集中化，避免形成另一个层面的依赖查找，目的是避免集中在同一个文件引发的代码冲突
+
+> 这里插一个问题，后面再看是不是有更合适的地方讨论，就是当分散了配置时候，实际上缺少了一份单一的可参考的配置文档（Rod Johnson当年可还是委婉的将一份单一的xml文档当成一个优势来阐述的，当然他面对的场景是DI还非主流，EJB充其量有个依赖查找时候的Java世界），去掉这份聚合文档的好处在于几乎已经把唯一一个会在代码库提交时候产生冲突的点去掉了，除此之外当需要聚合浏览的时候，可以利用@Configuration注解来做搜索，是grep还是IDE就凭习惯了
 
 
 
