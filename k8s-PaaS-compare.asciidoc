@@ -1,6 +1,6 @@
 k8s 兼容 PaaS产品对比（含自维护，不用）
 
-CNCF自己有个[page](https://landscape.cncf.io/grouping=landscape&landscape=certified-kubernetes-distribution,certified-kubernetes-hosted,certified-kubernetes-installer)干这个事情的，维度更多，有宣传意味，也不太符合特定条件下的诉求
+CNCF自己有个 https://landscape.cncf.io/grouping=landscape&landscape=certified-kubernetes-distribution,certified-kubernetes-hosted,certified-kubernetes-installer[page] 干这个事情的，维度更多，有宣传意味，也不太符合特定条件下的诉求
 
 灵雀、时速、阿里云就不必细说了，主要是自维护和自研
 
@@ -14,9 +14,9 @@ CNCF自己有个[page](https://landscape.cncf.io/grouping=landscape&landscape=ce
 
 这两种从远期上看的可选结果都应当是切中要害的成本选择，这也才（可能）是逻辑和实践统一的选择
 
-Jez Humble，畅销书籍的作者之一，[某次布道](https://www.devonsummit.com/wp-content/uploads/2018/03/jez-humble.pdf)时给出了devOps实践中的一些常见误区，其中之一就是买一兜子的工具
+Jez Humble，畅销书籍的作者之一， https://www.devonsummit.com/wp-content/uploads/2018/03/jez-humble.pdf[某次布道] 时给出了devOps实践中的一些常见误区，其中之一就是买一兜子的工具
 
-有一篇中文资料在引述这篇slide时候，显示了那个slide里面没有的[资料](https://blog.didiyun.com/index.php/2018/04/16/devops/)
+有一篇中文资料在引述这篇slide时候，显示了那个slide里面没有的 https://blog.didiyun.com/index.php/2018/04/16/devops/[资料]
 
 .k8s 兼容 PaaS产品对比（含自维护，不用）
 |===
