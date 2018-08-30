@@ -9,7 +9,37 @@ Spring Cloud和Spring Boot的联系紧密，除了特定大版本有强绑定的
 # Spring Cloud的构成
 Spring Cloud，可以认为由一票的子项目构成，这个可以从Spring Cloud的[首页](http://projects.spring.io/spring-cloud/)获知，但是这个页面的分类看起来又和Reference的不尽相同
 
-先以 Reference 为参照来看Cloud的结构
+## 先以 Reference 为参照来看Cloud的结构
+
+## 主页的列表
+
++ Spring Cloud Config
+
+我十分怀疑这是一个被广泛低估的组件，Spring Cloud所有官方文档开篇都会强调这个部分，目前看起来它的灵感来源就是对12 factor的外化配置部分的强化，这可能和国内一众的配置中心项目的侧重点都有所不同
+
++ Spring Cloud Netflix
++ Spring Cloud Bus
++ Spring Cloud for Cloud Foundry
++ Spring Cloud Open Service Broker
++ Spring Cloud Cluster
++ Spring Cloud Consul
++ Spring Cloud Security
++ Spring Cloud Sleuth
++ Spring Cloud Data Flow
++ Spring Cloud Stream
++ Spring Cloud Stream App Starters
++ Spring Cloud Task
++ Spring Cloud Task App Starters
++ Spring Cloud Zookeeper
++ Spring Cloud for Amazon Web Services
++ Spring Cloud Connectors
++ Spring Cloud Starters
++ Spring Cloud CLI
++ Spring Cloud Contract
++ Spring Cloud Gateway
++ Spring Cloud OpenFeign
++ Spring Cloud Pipelines
++ Spring Cloud Function
 
 _to be continue..._
 
