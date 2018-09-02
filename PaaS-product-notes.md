@@ -1,6 +1,6 @@
 # PaaS 产品学习笔记
 
-以下内容的分析思路主要摘抄整理自[Cloud Foundry:从数字化战略到实现](https://www.amazon.cn/dp/B075VW5Y7H)，作者是Pivotal资深专家，通过此书将Pivotal主要维护的开源 PaaS 项目 Cloud Foundry 的设计目标和其以此为基础的商业产品Pivotal Cloud Foundry的商业逻辑介绍给读者（当然不乏广告的嫌疑）
+以下内容的**分析思路**主要摘抄整理自[Cloud Foundry:从数字化战略到实现](https://www.amazon.cn/dp/B075VW5Y7H)，作者是Pivotal资深专家，通过此书将Pivotal主要维护的开源 PaaS 项目 Cloud Foundry 的设计目标和其以此为基础的商业产品Pivotal Cloud Foundry的商业逻辑介绍给读者（当然不乏广告的嫌疑）
 
 PaaS 产品解决的问题是降低SaaS应用的开发门槛，提高开发效率，它的直接用户是软件开发相关人员（包括且不限于开发工程师、运维工程师等，一些监控和日志等数据收集展示功能也适合产品及分析人员使用）
 
