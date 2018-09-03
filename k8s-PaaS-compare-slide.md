@@ -53,7 +53,24 @@ page_number: true
 
 ***
 
-## 先说结论
+## 候选方案
+
++ [灵雀云](http://www.alauda.cn/about/index.html)
+  - 成立于2014年
+  - [B+ 轮，披露总融资额3.38亿人民币](https://www.itjuzi.com/company/14241)
+ 
++ [时速云](https://www.tenxcloud.com/aboutus.html?aboutus)
+
+  - 成立于 2014 年 10 月
+  - [B 轮，披露的总融资额6300万人民币](https://www.itjuzi.com/company/16194)
+
++ 自维护
+  - 线上k8s基础设施依托I层容器服务，线下k8s纯自维
+  - CI/CD 基于开源软件组合自己设计方案
+  
+***
+
+# 先说结论
 
 为了一个更顺畅地起步，并且由于在起步阶段商业产品在安装维护k8s，权限认证方面的明显优势，需要选择灵雀
 
@@ -84,31 +101,6 @@ page_number: true
 + 收益/成本的评估比较主观和模糊，来源于直接和间接支出的人力和时间成本的拍脑袋估算
   - 比如发生问题寻求客服帮助，包括查手册、IRC、电话、邮件、等待support人员到场等
   - 再比如说需要补充的人员的预计的成本，一个有着足够经验的工程师，应该最低月薪25k左右，也就是雇佣总成本在45w以上，但是找到他花费的时间成本会比较高
-
-***
-
-# 候选方案1
-
-+ [灵雀云](http://www.alauda.cn/about/index.html)
-
-  - 成立于2014年
-  - [B+ 轮，披露总融资额3.38亿人民币](https://www.itjuzi.com/company/14241)
-
- 
-+ [时速云](https://www.tenxcloud.com/aboutus.html?aboutus)
-
-  - 成立于 2014 年 10 月
-  - [B 轮，披露的总融资额6300万人民币](https://www.itjuzi.com/company/16194)
-
-
-***
-
-# 候选方案2
-
-+ 自维护
-  - 线上k8s基础设施依托I层容器服务
-  - 线下k8s纯自维
-  - 持续集成环境（CI）及部署流水线（CD）使用开源软件组合自己设计方案
 
 ***
 
