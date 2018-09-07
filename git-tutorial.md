@@ -32,6 +32,7 @@
 - git commit -a
 - git status
 - git remote -vv
+- git remote add
 - git remote show
 - git branch -avv
 
