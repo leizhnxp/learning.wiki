@@ -32,6 +32,7 @@
 - git commit -a
 - git status
 - git remote -vv
+- git remote show
 - git branch -avv
 
 大致应该就这些，看上面资料搞明白这些干嘛的基本上就能生存了，可能还需要git config，不过总觉得这个命令，看屏幕提示来足够了，如果觉得学有余力，搞懂
