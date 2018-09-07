@@ -46,7 +46,7 @@
 # 其他
 
 - gitlab要配置公钥进行ssh访问，方便git的remote操作，至少看[这个](https://docs.gitlab.com/ce/ssh/README.html#adding-a-ssh-key-to-your-gitlab-account)
-- git 工作流，阮老师[那篇](http://www.ruanyifeng.com/blog/2015/12/git-workflow.html)真的很好了，按说佛头着粪的事一直是我想努力避的，但这个问题确实有必要额外做个[导读(git-workflow)
+- git 工作流，阮老师[那篇](http://www.ruanyifeng.com/blog/2015/12/git-workflow.html)真的很好了，按说佛头着粪的事一直是我想努力避的，但这个问题确实有必要额外做个[导读](git-workflow)
 
 如果说这里想强调点什么，那就是git和svn真的完全不一样，git不是装一个小海龟然后同步代码这点事儿（svn真的就把大家对它的认识退化成这样了），它是可以实实在在的来帮忙管好代码的，这里还没有涉及更有意思的东西，因为仅仅是日常的使用方面，已经提供了很多变化和可能性
 
