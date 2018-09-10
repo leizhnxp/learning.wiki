@@ -97,3 +97,5 @@ spring init -d=web,cloud-config-client --description="a cloud config client app"
 熟悉Spring的同学一定也知道为什么这里的属性值为什么那么写
 
 可是这样并不能表示client和config server连起来了，文档中给出了一个验证的方法，用localhost:8080/env，但是这下又一次表明文档写的不全
+
+_**...to be continue...**_
