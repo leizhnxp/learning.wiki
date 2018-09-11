@@ -1,3 +1,8 @@
+
+openssl一直是觉得是个奇葩的工具，非人类，下辖的各种command和option同名...各种凌乱
+
+## 正文
+
 [从这里抄的命令](https://techglimpse.com/sha256-hash-certificate-openssl/)
 ```
 openssl req -x509 -nodes -sha256 -days 365 -newkey rsa:2048 -keyout techglimpse.com.key -out techglimpse.com.crt
