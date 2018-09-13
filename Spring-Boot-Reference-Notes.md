@@ -12,7 +12,7 @@ Spring Boot Reference 有一个[章节](https://docs.spring.io/spring-boot/docs/
 
 貌似这个章节有点多余，既然是官方文档，直接去官网上看好了，但考虑到Spring Boot作为一个成熟开源项目，其自身稳步迭代的能力，该文档的版本问题不应该被回避
 
-这里是想以2.0.4.RELEASE为基础来进行学习，希望能在2.1.x.RELEASE之前，将文档通读完成，目前看[Spring Boot的发版计划](https://github.com/spring-projects/spring-boot/milestones) 2.1版本第二个里程碑是8.21，然后就是RC1版在9.21，放弃一些不必要的细节是应该能做得到的
+这里是想以2.0.4.RELEASE为基础来进行学习，希望能在2.1.x.RELEASE之前，将文档通读完成，目前看[Spring Boot的发版计划](https://github.com/spring-projects/spring-boot/milestones) 2.1版本第二个里程碑是8.21，然后就是RC1版在9.21，~~放弃一些不必要的细节是应该能做得到的~~ （2018.9.13 事实证明一个月不努力还是很难做到的，[2.0.5 已发](https://github.com/spring-projects/spring-boot/releases/tag/v2.0.5.RELEASE)）
 
 ## 根目录
 
