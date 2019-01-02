@@ -17,13 +17,13 @@ docker基本上是个单机的玩意儿，所以安装起来并不复杂，看�
 + 首先是必须要明白docker说的容器就是linux容器而不是其他，所以docker for windows/mac这类产品本质上也就是个虚拟机加个周边
 + 然后就是周边，其实就是docker的客户端服务器架构的能力，win/mac上装一个docker客户端，操控另一台机器上的docker引擎而已
 + 任何非linux平台上的docker产品解决方案不是它们不能用，而是涉及了一些docker公司自身战略利益的鸡肋产品，而这些东西估计现实中除非特别的原因，否则碰她意义也不大，比如docker-machine，当然多了解学习一下也没坏处
-+ 所以建议一开始为了后面上手直接装个虚拟机，省掉复杂的docker for win/mac 安装，直接linux里安装docker即可
++ 所以建议一开始为了后面上手直接装个虚拟机，省掉复杂的docker for win/mac 产品理解，直接linux里去耍docker完事了
 
 另外，关注下官方文档安装中```yum list docker-ce --showduplicates | sort -r```的上下文，可以指引安装一个非最新版本
 
 ### 上手
 
-对于docker，阮老师那篇不错，基本涵盖了常用的命令和子命令以及option，所以这一节基本内容参考该篇即可
+对于docker，阮老师那篇不错，基本涵盖了常用的命令和基本概念，所以这一节基本内容参考该篇即可
 
 但是阮老师举得例子是那个官方的hello-world，没什么鸟用，这里以redis为例，启动并访问一下
 
@@ -56,7 +56,7 @@ docker基本上是个单机的玩意儿，所以安装起来并不复杂，看�
   - 大致了解docker image的制作，Dockerfile中的各种指令用途（其实真正有用的Dockerfile也不一定多复杂，参照我们自己的）
   - javaer可以了解一下JDK8关于容器cpu和内存限制支持的[混乱历史](http://www.concurrent.work/docker/java/jvm/gc/pitfalls-about-running-java-inside-container/)
   - 使用spring boot的javaer还要关注下如何[启动容器时传入](https://medium.com/@cl4r1ty/docker-spring-boot-and-java-opts-ba381c818fa2)必要的虚拟机参数
-  - 还是javaer，真烦，还得注意如何在容器内[使用jmap -heap这类传统扳手](https://blog.csdn.net/kinginblue/article/details/78078028)
+  - 还是javaer，还得注意如何在容器内[使用jmap -heap这类传统扳手](https://blog.csdn.net/kinginblue/article/details/78078028)
 + 了解下docker registry世界的命名规则
 
 ### 一些可能会用到的工具脚本（只适用于centos）
