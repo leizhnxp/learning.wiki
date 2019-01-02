@@ -6,7 +6,7 @@
 
 ## 关注重点
 
-起步、起步、起步：安装、上手、以及通向生存之路的指引，面向0起点
+起步：安装、上手、以及通向生存之路的指引，面向0起点
 
 ### 安装
 
@@ -44,15 +44,20 @@ docker基本上是个单机的玩意儿，所以安装起来并不复杂，看�
 
 大致是这些，应该比阮老师那个更实用主义一点
 
-除此之外，值得在了解下docker-compose的用法，因为他可以把docker 的命令、子命令、option等文档化（也就是更利于版本化），符合通常的配置管理实践原则，只是从其产品目的上看，也是主要关注开发和测试的流程，而不是生产环境，本质上是一个提高个人生产力的工具；可以把玩一下
+除此之外，值得再了解下docker-compose的用法，因为他可以把docker 的命令、子命令、option等文档化（也就是更利于版本化），符合通常的配置管理实践原则，只是从其产品目的上看，也是主要关注开发和测试的流程，而不是生产环境，本质上是一个提高个人生产力的工具（事实上，docker试图将其作为另服务编排工具的努力失败了，现在这个产品很尴尬）；可以把玩一下
 
 ### 生存
 
 这里还是只设目标不列举细节
 
 + 使用docker来把redis、nginx、mysql等所有自己经常要用到的基础设施run起来用于开发的调试，上面上手的redis很初级
-+ 自定义上述环境的配置，了解二者如何挂卷——数据，如何设置环境变量——配置
-+ 逐渐将上述环境应用于日常开发测试，这里有个例子，[平台侧调试用相关工程](http://10.1.32.31/lzh/platform-debug-workspace)，这是UAT之前的一个版本，当时只做到能run起来，但还是需要额外的安装node和maven来执行构建，内有详细说明
++ 自定义上述环境的配置，了解二者如何挂卷——数据、配置，如何设置环境变量——另一个主要的配置值来源
++ 逐渐将上述环境应用于日常开发测试，这里有个例子，[平台侧调试用相关工程](http://10.1.32.31/lzh/platform-debug-workspace)，这是UAT之前的一个版本，当时只做到能run起来，但还是需要额外的安装node和maven来执行构建，内有详细说明；在这个过程中会涉及到
+  - 大致了解docker image的制作，Dockerfile中的各种指令用途（其实真正有用的Dockerfile也不一定多复杂，参照我们自己的）
+  - javaer可以了解一下JDK8关于容器cpu和内存限制支持的[混乱历史](http://www.concurrent.work/docker/java/jvm/gc/pitfalls-about-running-java-inside-container/)
+  - 使用spring boot的javaer还要关注下如何[启动容器时传入](https://medium.com/@cl4r1ty/docker-spring-boot-and-java-opts-ba381c818fa2)必要的虚拟机参数
+  - 还是javaer，真烦，还得注意如何在容器内[使用jmap -heap这类传统扳手](https://blog.csdn.net/kinginblue/article/details/78078028)
++ 了解下docker registry世界的命名规则
 
 ### 一些可能会用到的工具脚本（只适用于centos）
 
