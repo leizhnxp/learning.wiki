@@ -49,7 +49,7 @@ kubectl本身的安装和配置
 + 正确[放置](https://kubernetes.io/docs/tasks/tools/install-kubectl/#configure-kubectl)kubeconfig文件
   - 如果是minikube，去对应的路径看一下它确实在那里了！
 + 记得配置好[自动补全](https://kubernetes.io/docs/tasks/tools/install-kubectl/#enabling-shell-autocompletion)
-  - 这一点windows下跑kubectl就差点了，但是还好有win10，win10还好有WSL，所以可以看这里[试试](https://medium.com/@sandipchitale/command-completion-for-minikube-and-kubectl-on-windows-10-580710bc464c)
+  - 这一点windows下跑kubectl就差点了，但是还好有win10，因为win10有[WSL](https://docs.microsoft.com/zh-cn/windows/wsl/install-win10)，所以可以看这里[试试](https://medium.com/@sandipchitale/command-completion-for-minikube-and-kubectl-on-windows-10-580710bc464c)
 
 好了这时候就可以跑一把了
 
