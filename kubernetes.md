@@ -28,11 +28,11 @@ kubernetes学习曲线有点陡，如果预先了解一些docker的概念并且�
 
 kubernetes的安装是个大问题，按说最好的学习入口是minikube（这一点和docker正好相反，这个bundle很有价值，docker for win/mac更像把问题搞复杂了，minikube确实是简化了问题——一个易于上手的环境），但是因为有墙，打了点折扣，但还好有[好事者](https://yq.aliyun.com/articles/221687)解决了绝大多数的问题
 
-另一个值得考虑使用[Rancher](https://www.cnrancher.com/)来执行安装kubernetes集群，而且Rancher号称自己产品是生产级别的，相比较起来，界面也比dashboard做了必要的增强，又没有填很多累赘的东西；另外，毕竟后面还有一些事情，Rancher也能起到很好的辅助作用，Rancher单机安装也很容易，几乎无门槛，可参考[这里](https://www.cnblogs.com/DaweiJ/articles/8984872.html)手把手
+另一个值得考虑使用[Rancher](https://www.cnrancher.com/)来执行安装kubernetes集群，而且Rancher号称自己产品是生产级别的，相比较起来，界面也比dashboard做了必要的增强，又没有添很多累赘的东西；另外，毕竟后面还有一些事情，Rancher也能起到很好的辅助作用，Rancher单机安装也很容易，几乎无门槛，可参考[这里](https://www.cnblogs.com/DaweiJ/articles/8984872.html)手把手
 
-但长远看还是要具备脱离开这类辅助工具来安装和使用k8s的能力，这样才能从根本上理解kubernetes的设计理念和能力
+如果可能，还是应当尝试独立安装kubernetes，有助于更进一步的了解和理解k8s的架构；极客时间专栏推荐[kubeadm](https://kubernetes.io/zh/docs/setup/independent/install-kubeadm/)，这也是未来官方支持的面向生产的解决方案，但专栏对此没做过多细节描述，绕墙的技巧自然是不能多说，比较敏感，不方便公开的仔细地说；如果遇到任何拉镜像的问题，可以参考[这里](https://blog.csdn.net/jinguangliu/article/details/82792617?utm_source=blogxgwz0)，细节就不多细扯了，有洁癖的自己搭一个，没洁癖的用别人搭好的一样；如果说墙有什么好处，那也就是逼着不得不在这个阶段就先多明白一点docker image制作和使用的一些概念了
 
-如果可能，还是应当尝试独立安装kubernetes，有助于更进一步的了解和理解k8s的架构；极客时间专栏推荐kubeadmin，这也是未来官方支持的面向生产的结局方案，但专栏对此没做过多细节描述，绕墙的技巧自然是不能多说，比较敏感，不方便公开的仔细地说；现在比较主流的办法可以参考[这里](https://blog.csdn.net/jinguangliu/article/details/82792617?utm_source=blogxgwz0)，细节就不多细扯了，有洁癖的自己搭一个，没洁癖的用别人搭好的一样；天朝的墙有时候也有些好处，就是被逼着学更多，比如这里如果要自己搭，那也不得不在这个阶段就先要搞清楚docker image制作和访问的一些概念了；如果不想折腾梯子，又不想在境外花钱租个vps（其实GCP、AWS、Azure都有免费额度可用，也可以考虑），暂时想绕过去进入下一个阶段，那就用阿里云修改版的minikube，或者Rancher
+如果不想折腾梯子，又不想在境外花钱租个vps（其实GCP、AWS、Azure都有免费额度可用，也可以考虑），暂时想绕过去进入下一个阶段，首选阿里云修改版的minikube，或者Rancher
 
 ### 上手
 
