@@ -39,7 +39,7 @@ git 仓库断电后修复记录
 ## 修复
 
 + gitlab的库，将refs/head/master和开发同学个人feature分支回退回mr18的状态，commitID从gitlab web获取
-+ 同学本地库修复.git/refs/remotes/origin/ 和 refs/head/的feature分支，根据.git/logs中记录的信息
++ 同学本地库修复.git/refs/remotes/origin/ 和 refs/head/的feature分支，根据.git/logs中记录的信息，使用[git update-ref](https://git-scm.com/book/zh/v2/Git-%E5%86%85%E9%83%A8%E5%8E%9F%E7%90%86-Git-%E5%BC%95%E7%94%A8#r_git_refs)命令
 + 这时候直接push这个feature分支到远端，发现远端还有问题，一些empty的object，化身为运维登陆gitlab服务器，在该repository目录中```find ./objects -type f -empty -delete -print```
 
 # 其他
