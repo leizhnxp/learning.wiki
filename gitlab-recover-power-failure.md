@@ -41,3 +41,7 @@ git 仓库断电后修复记录
 + gitlab的库，将refs/head/master和开发同学个人feature分支回退回mr18的状态，commitID从gitlab web获取
 + 同学本地库修复.git/refs/remotes/origin/ 和 refs/head/的feature分支，根据.git/logs中记录的信息
 + 这时候直接push这个feature分支到远端，发现远端还有问题，一些empty的object，化身为运维登陆gitlab服务器，在该repository目录中```find ./objects -type f -empty -delete -print```
+
+# 其他
+
++ 备份恢复素材敏感，私藏了，目录在working\doc\arrail\backup
